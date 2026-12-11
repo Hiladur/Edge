@@ -1,0 +1,62 @@
+[
+ {
+  "id": 6646,
+  "created": 1796987848,
+  "source": "pump",
+  "status": "sent",
+  "grade": "B",
+  "text": "📈 Established pump, 4:47 PM IST · 1 token\n\n**🟡 B · [CALYPSO](https://dexscreener.com/robinhood/0x0d0b085cfcab3f45e1da21a3543e92dcb53eaec0ff5571ca813951698eafdd19) · RH · Buy-led +442% 6h, but LP is unlocked and no socials are listed.**\n⚠️ Ticker clash: another $CALYPSO on ROBINHOOD (Calypso, $120k) +2 more — check the CA\n⚔️ Leader race vs $CALYPSO (ROBINHOOD, $121.2k mcap)\n❔ CA not found on official links\n🐸 Meme · 🌱 6h\n⚠️ LP unlocked (100%) · Single holder owns 26.7% (ex-LP): whale-driven pumps reverse fast · No socials/website on DexScreener\n⚠️ LP 100% unlocked — rug risk, size small\nLikely driver: One wallet holds 26.7% (whale-driven)\n🕵️ 🔴 Bundled: 6 wallets bought 7% · 25 snipers, 16 still holding · LP unlocked · top10 16%\n\n| Metric | Value |\n|---|---|\n| Mcap | $237.7k · ATH new high |\n| Price | 1h +25% · since launch +1539% |\n| 15m trend | ↘ fading |\n| Liquidity | $103.2k (43% of mcap) |\n| Vol | $755.6k 24h · $94.9k 1h (▼ 1h 0.8x vs 6h hourly avg) |\n| Trigger | +442% h6 |\n| Pullback | -80% off high |\n| Buyers | 56% of trades (5m) · buyers unverified (count only) |\n📋 Action: Wait for 10–15% pullback\n🎯 Target $273.3k (+15%) · Stop $209.2k (−12%) · R:R 1.2:1\n🛡 Wide stop $105.9k (−55%)\nNot financial advice.",
+  "why": "LP-unlocked card (Robinhood) where a soft-signal clear would be wrong; also stop at −12% fallback while support exists",
+  "ticker_key": "CALYPSO"
+ },
+ {
+  "id": 6637,
+  "created": 1796986059,
+  "source": "pump",
+  "status": "suppressed",
+  "grade": "C",
+  "text": "📈 Established pump, 4:17 PM IST · 1 token\n\n**🟡 C · [CALYPSO](https://dexscreener.com/robinhood/0x64113adb65868db9f7f4606af80ba813035abc4f90b5cf53fb5111e6ef6a67e5) · RH · +27% h1 burst, but recent candles have already faded and it sits mid-range.**\n⚔️ Leader race vs $CALYPSO (ROBINHOOD, $175.8k mcap)\n❔ CA not found on official links\n**💧 High vol + liquidity vs mcap: vol 1.7x avg · liq 3.1x avg**\n🐸 Meme · 🌱 2d 4h\n💡 Unexplained launchpad token\n🕵️ 🟡 Watch · LP unverifiable · top10 21%\n⚠️ Uniswap v4 hook could not be read · LP lock unverifiable (Uni v4) · Single holder owns 47.1% (ex-LP): concentrated supply, whale-driven pumps reverse fast\nLikely driver: One wallet holds 47.1% (whale-driven)\n👛 Net +$11 (bought $8.1k · sold $8.1k · 3/6 hold)\nfomo traderpow · $1.5k · first 3:16 AM (sold all at 8:46 AM)\nfomo jotagezin · $1.9k · 3:19 AM (sold all at 7:53 AM)\nKien 51% W · $728 · 3:22 AM (sold all at 3:29 AM)\n+3 more\n↳ 24h +$11 · last: sell $574 8:46 AM @ $161.5k, sell $2.2k 7:53 AM, sell $814 4:54 AM\n\n✅ Safety cross-checked (own on-chain read)\n| Metric | Value |\n|---|---|\n| Mcap | $120.4k · ATH -63% |\n| Price | 1h +27% · 24h +466% |\n| 15m trend | ↘ fading |\n| Liquidity | $81.2k (67% of mcap) |\n| Vol | $1.01M 24h · $7.2k 1h (▼ 1h 0.9x vs 6h hourly avg) |\n| Trigger | +27% h1 |\n| Buyers | 56% of trades (5m) · buyers unverified (count only) (thin) |\n| Range | Support $111.7k (3 touches, -7.2%) · resistance $165.7k (+38%) |\n📋 Action: Avoid\nNot financial advice.",
+  "why": "Uni v4 LP unverifiable + R:R card",
+  "ticker_key": "CALYPSO"
+ },
+ {
+  "id": 6792,
+  "created": 1797005269,
+  "source": "floor",
+  "status": "sent_clog",
+  "grade": "C",
+  "text": "🏠 Floor holders · 9:35 PM · 8 tokens (peak ≥ $250k)\n\n**🟢 C · [ACR](https://dexscreener.com/solana/gdsjszqxqnt8saibuapscnvppqf8gangdafav59l3htf) · SOL · Holding above its first-24h peak — +141% vs that peak.**\n🔼 Moved up a tier\n🐸 Meme · 🌱 3.1d\n⚠️ no social links or website on DexScreener\n🧯 Dump risk: Low (top10 6.8%, dev 5.5%)\n📊 Jup organic 0 (low)\n🛑 Copycat of $ACR (SOL, $3.04B mcap) · c4fs…pump\n\n| Metric | Value |\n|---|---|\n| Mcap | $9.10M · 241% of $3.78M first-24h peak (hr 23) (above the first-24h peak) · ATH new high |\n| Price | 1h +3% · 24h +42% |\n| Liquidity | $190.6k (2.1% of mcap) |\n| Vol 24h | $92.5k |\n| Holders | 2,801 · 20h ➖ 0.0% |\n| Buyers | 60% of trades (24h) · buyers unverified (count only) |\n| Support | none within 30% |\n📋 Action: Avoid\n\n📜 Seen 2 days · first $5.62M (10 Dec) · +60% · 2 sources\nNot financial advice.",
+  "why": "floor-holders card, liq 2.1% of MC on $9.1M (thin-side example), copycat",
+  "ticker_key": "ACR"
+ },
+ {
+  "id": 6729,
+  "created": 1796999491,
+  "source": "report",
+  "status": "sent",
+  "grade": null,
+  "text": "📋 **C digest** · 7–8 PM IST · 7 tokens · watch only · part 1/2\n\n🟢 **#BASEMONKE** · BASE · meme\n⏱ 2d · 💰 MC $146k · ATH $306k (−52%)\n💧 Liq $40.4k (28%) · 📊 Vol 1h $8.17k · 24h $140k\n📈 Buy-led +39% 6h, but buyers 69% on a thin sample · 💵 smart money in\n⚠️ Uniswap v4 hook could not be read · LP lock unverifiable (Uni v4) · Single holder owns 15.2% (ex-LP): whale-driven p…\n👀 First seen 9 Dec\n[DexScreener](https://dexscreener.com/base/0x9239bb2fe41c468e0994ad0148ab9c9175eaf8a90a38648a481f7156b3dd72f2) · [Fomo](https://fomo.family/tokens/base/0x64049ed0b53d05a80f9ea85a0b558df2476aba5e) · [X](https://x.com/search?q=0x64049ed0b53d05a80f9ea85a0b558df2476aba5e&f=live)\n#BASEMONKE #C #BASE #meme\n\n🟢 **$RESET** · SOL · meme\n⏱ 10h · 💰 MC $265k · ATH $348k (−24%)\n💧 Liq $33.3k (13%) · 📊 Vol 1h $114k · 24h $656k\n📈 Buy-led +55% 1h, but no socials are listed\n⚠️ No socials/website on DexScreener\n👀 First seen 3:47 PM\n[DexScreener](https://dexscreener.com/solana/5ywwd7kd3adl9zrcba7tftomvdueqxm1tpuzknt7mipm) · [Fomo](https://fomo.family/tokens/solana/9btacLMicTS4xkHNkGSX28cPYQ2x3H2pzgQJgN2xpump) · [X](https://x.com/search?q=9btacLMicTS4xkHNkGSX28cPYQ2x3H2pzgQJgN2xpump&f=live)\n$RESET #C #SOL #meme\n\n🟡 **$QEPE** · ETH · meme\n⏱ 7h · 💰 MC $216k · ATH $216k (−0%)\n💧 Liq $33.8k (16%) · 📊 Vol 1h $0.00 · 24h $213k\n📈 +14496% h24, but the hook is unverified and thin sample\n⚠️ Unverified v4 hook (0x2f43eaa4eb27130c6935fe93b2a416ff5cb1e145) · LP lock unverifiable (Uni v4) · Single holder owns…\n🛑 Copycat of $QEPE (SOL, $666.4k mcap) · 9D45…pump\n👀 New\n[DexScreener](https://dexscreener.com/ethereum/0xc47437ca46ad560b10bb891f32ec01aebe3a84fe2f9885b34f8436042fdd2a58) · [Fomo](https://fomo.family/tokens/ethereum/0xbaf0801e48108d53447ad99a4afbf8955b940fce) · [X](https://x.com/search?q=0xbaf0801e48108d53447ad99a4afbf8955b940fce&f=live)\n$QEPE #C #ETH #meme\n\n🟡 **$GSPEED** · BASE\n⏱ 2mo · 💰 MC $365k · ATH $365k (−0%)\n💧 Liq $35.9k (9.8%) · 📊 Vol 1h $1.55k · 24h $2.15k\n📈 Mid-range · 💵 smart money in\n⚠️ LP lock unverifiable (Uni v4)\n👀 New\n[DexScreener](https://dexscreener.com/base/0xae51c0fcb0f1efeda60f4121f66b2302952c46d2e9bb22beb134fe6c618be9ed) · [Fomo](https://fomo.family/tokens/base/0xA0dD634A9D3C91829081Fc66B90103A3E5c6aeeC) · [X](https://x.com/search?q=0xA0dD634A9D3C91829081Fc66B90103A3E5c6aeeC&f=live)\n$GSPEED #C #BASE\n\n🟡 **$PNUT** · SOL · meme\n⏱ 1h · 💰 MC $75.8k · ATH $93.1k (−19%)\n💧 Liq $17.3k (23%) · 📊 Vol 1h $270k · 24h $342k\n📈 Buyers still lead, but LP is unlocked\n⚠️ LP partially unlocked · LP notes: pump_fun_amm: 100.0% locked; meteoraDlmm: 0.0% locked; meteora_damm_v2: 0.0% locked\n⚠️ LP 100% unlocked — rug risk, size small\n👀 New\n[DexScreener](https://dexscreener.com/solana/abszsygqneoyiqlpemkpvipc5fr2qcawp2b6mvvg4a8t) · [Fomo](https://fomo.family/tokens/solana/8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump) · [X](https://x.com/search?q=8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump&f=live)\n$PNUT #C #SOL #meme #launch\n\n🟡 **$PUNCH** · SOL\n⏱ 10mo · 💰 MC $4.74M · ATH $7.52M (−37%)\n💧 Liq $458k (9.7%) · 📊 Vol 1h $427k · 24h $9.41M\n🛡 Bouncing off support after a 37% pullback · 💵 smart money in\n📢 [a Trade ideas call](https://t.me/example_channel/1)\n👀 First seen 1:48 PM\n[DexScreener](https://dexscreener.com/solana/a6khmifzn9am7vkbtvp4fzny9bco2jp63r9dphaw1vrq) · [Fomo](https://fomo.family/tokens/solana/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump) · [X](https://x.com/search?q=NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump&f=live)\n$PUNCH #C #SOL\n\nNot financial advice.",
+  "why": "C digest: $PNUT block with conflicting LP lines (partially unlocked vs 100% unlocked) and $QEPE Vol 1h $0.00",
+  "ticker_key": "PNUT"
+ },
+ {
+  "id": 903,
+  "created": 1796300971,
+  "source": "ideas",
+  "status": "sent",
+  "grade": "B",
+  "text": "📣 Trade ideas call, 5:58 PM IST · 1 token\nOverDose Gems Calls: The craziest thing is that exactly 2 years ago in December we had shit like $PNUT hitting $2B mc.. I wanna say that we …\n> **🟢 B · [Pnut ](https://dexscreener.com/solana/4azrpnefcj7iw28rju5auyeqhycvdcnm8cswyl51ay9i) · SOL · Buy-led 38% pullback.**\n🧭 Unmapped\n\n**🔥 High-confluence setup: volume rising + bouncing off support**\n\n| Metric | Value |\n|---|---|\n| Age | 25mo |\n| Mcap | $27.42M · ATH $44.51M (23 Oct 9:30 PM, since ~41d, -38%) · Low since ATH $23.29M (8 Nov 2:30 AM, +18%) |\n| Liquidity | $1.94M (7.1% of mcap) |\n| Volume | $683.5k 24h · $29.9k 1h |\n| Vol change | ▲ 1h 1.2x vs prior 4h avg · ▲ 24h +112% vs prior day |\n| Pullback | 38% off high |\n| Buys | 77% of $ ($16.1k/$4.7k, last 37m) · 61% of trades (247/157, 1h) 🟢 · avg buy $93 vs avg sell $37 |\n| Range | Support $27.09M (10 touches, -1.2%) · resistance $28.35M (+3.4%) |\n| 1h trend | ↘ fading |\n\n⚠️ 🔎 matched by ticker\n🕵️ LarpCheck: [LIKELY REAL 72](https://larpcheck.app/c/kY7FZ7Zaug) · OK 80 · Real meme, unofficial tribute, spread-out holders: 83k holders, top 10 hold 12%.\nSocials: [Twitter](https://x.com/holdpnut?s=11), [Telegram](https://t.me/pnutportal), [site](https://www.pnutsol.com/)\n[X](https://x.com/holdpnut?s=11) · [Telegram](https://t.me/pnutportal) · [Website](https://www.pnutsol.com/)\n📋 Action: Wait for support $27.09M\nNot financial advice.",
+  "why": "ideas card: Support $27.09M at −1.2% (stop-within-1%-of-price case: stop would sit ~1% under price)",
+  "ticker_key": "PNUT"
+ },
+ {
+  "id": 6708,
+  "created": 1796996025,
+  "source": "pump",
+  "status": "sent_clog",
+  "grade": "C",
+  "text": "📈 Established pump, 7:03 PM IST · 1 token\n\n**🟠 C · ⭐ [QEPE](https://dexscreener.com/ethereum/0xc47437ca46ad560b10bb891f32ec01aebe3a84fe2f9885b34f8436042fdd2a58) · ETH · +14496% h24, but the hook is unverified and thin sample.**\n⚔️ Leader race vs $QEPE (ROBINHOOD, $244.5k mcap)\n🐸 Meme · 🌱 6h\n⚠️ Unverified v4 hook (0x2f43eaa4eb27130c6935fe93b2a416ff5cb1e145) · LP lock unverifiable (Uni v4) · Single holder owns 23.5% (ex-LP): whale-driven pumps reverse fast\n🧯 Dump risk: Medium (top10 68%, dev 9.2%)\n🕵️ 🔴 Bundled: 12 wallets bought 92% at launch · 12 snipers, all still holding · dev 9% · LP unverifiable\n🛑 Copycat of $QEPE (SOL, $666.4k mcap) · 9D45…pump\nLikely driver: One wallet holds 23.5% (whale-driven)\n\n| Metric | Value |\n|---|---|\n| Mcap | $215.6k |\n| Price | since launch +14496% |\n| Liquidity | $33.8k (16% of mcap) |\n| Vol | $212.8k 24h · $0.00 1h (▼ 1h 0.0x vs 6h hourly avg) |\n| Trigger | +14496% h24 |\n📋 Action: Wait for 10–15% pullback\n🟢 Turnover 0.99x\nNot financial advice.",
+  "why": "pump card: Vol 1h $0.00 while 24h $212.8k at 6h age; all-12-snipers-holding bundle",
+  "ticker_key": "QEPE"
+ }
+]

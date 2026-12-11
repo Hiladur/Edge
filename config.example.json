@@ -1,0 +1,14 @@
+{
+  "_note": "PLACEHOLDER thresholds so the desk runs out of the box. The production grading thresholds are private and not in this repo. Copy to config.json to tune.",
+  "max_cards_per_run": 5,
+  "gates": {
+    "min_mcap_usd": 50000,
+    "min_liq_usd": 10000,
+    "min_vol24_usd": 25000,
+    "buy_led_share": 0.55,
+    "launch_age_h": 24,
+    "zone_lookback_4h": 24,
+    "zone_width_pct": 8,
+    "max_support_dist_pct": 15
+  }
+}
