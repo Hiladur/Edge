@@ -13,15 +13,15 @@ Track: **Trading & Financial Markets** (CoinGecko API × Superteam "Long Tail" h
 
 ## Screenshots
 
-Real cards from the production desk (chat IDs removed), and a real run of the offline replay.
+Real cards from the production desk (chat IDs and wallet labels removed), each with the logged market-cap peak after the alert (not trade profit), and a real run of the offline replay.
 
-**🎯 Buy now**: a support-zone bounce with entry, target, stop and the 📋 Copy CA button
+**🎯 Buy now**: volume rising and bouncing off support, with the 📋 Copy CA button
 ![Buy now card](docs/screenshots/01_buy_now.png)
 
 **⏳ Waiting for trigger**: the action names the support level to wait for
 ![Waiting card](docs/screenshots/02_waiting.png)
 
-**🏁 Exits & updates**: doubling follow-ups (+100% / 2x, +200% / 3x)
+**🏁 Exits & updates**: doubling follow-ups (+200% / 3x)
 ![Follow-up cards](docs/screenshots/03_followup.png)
 
 **Dry run**: `python run.py scan --replay` (DRY_RUN console output)
