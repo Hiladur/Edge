@@ -1,17 +1,17 @@
-# SCOUT
+# EDGE
 
-**SCOUT: smart, timely memecoin intel across chains.** Solana-first, multi-chain through CoinGecko onchain data.
+**Claim your edge.** *EDGE: smart, timely memecoin intel across chains.*
 
-A wallet ping alone is noise: the token may already be at its top, or dead with no momentum. SCOUT only sends a card when
-smart money, a real support, rising volume and onchain safety checks **line up**, then keeps updating you as the call plays out.
+Nowadays many traders have stopped touching memecoins: too many rugs, and the hope of asymmetric gains is gone. With the right tools, anyone can build their own edge.
+EDGE is that toolset. A wallet ping alone is noise: the token may already be at its top, or dead with no momentum. EDGE only sends a card when smart money, a real support,
+rising volume and onchain safety checks **line up**, then keeps updating you as the call plays out. Solana-first, multi-chain through CoinGecko onchain data.
 
 | | Pillar | In one line |
 |---|---|---|
-| **S** | **Smart money** | Cielo wallet buys and Helius wallet/holder data, with size, timing and who is still holding |
-| **C** | **Confluence** | Fires only when wallets + support + volume agree (and says which ingredients fired) |
-| **O** | **On-chain safety** | LP proof, sniper, dev and holder-exit checks, and a refusal when they fail |
-| **U** | **Updates** | 🏁 follow-ups at each doubling and 🎯 dip re-entries, so a call is tracked, not posted once |
-| **T** | **Timely** | Catches tokens mid-move: not at the top, not dead at the bottom |
+| **E** | **Early & timely** | Catches tokens mid-move: not at the top, not dead at the bottom |
+| **D** | **Dip re-entries & follow-ups** | 🏁 follow-ups at each doubling and 🎯 dip cards for the next wave, so a call is tracked, not posted once |
+| **G** | **Guarded** | LP proof, sniper, dev and holder-exit checks, and a refusal when they fail |
+| **E** | **Evidence** | Smart money (Cielo + Helius) + confluence of independent signals + an AI meme/utility tag explaining what the token is |
 
 Track: **Trading & Financial Markets** (CoinGecko API × Superteam "Long Tail" hackathon, Dec 2026).
 Demo video: https://youtu.be/Bw-7AfId1_Y · Live demo channel: [TG channel]
@@ -19,22 +19,22 @@ Demo video: https://youtu.be/Bw-7AfId1_Y · Live demo channel: [TG channel]
 > Data by [CoinGecko](https://www.coingecko.com/en/api) (CoinGecko API / GeckoTerminal onchain data). Not financial advice.
 > Every outcome below is a market-cap snapshot or an OHLCV high after the alert, **not trade profit**.
 
-## Start here: a Solana case (TWO)
+## Start here: a Solana case (TWO, Evidence)
 
 Alert **9 Dec 2026, 6:59 PM IST** · MC $134.8k · CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 
-A Telegram caller's thesis, one tracked wallet and a 3.3x volume burst landed on a 1-hour-old token. SCOUT put the three on one
+A Telegram caller's thesis, one tracked wallet and a 3.3x volume burst landed on a 1-hour-old token. EDGE put the three on one
 card (plus an AI tag, "Anonymous stranger chat webapp", and a product check). Peak about **$2.52M (18.7x) 21 hours later**, after a
 −51% shakeout first.
 
 ![TWO](docs/cases/trade_ideas_TWO.png)
 
-Without SCOUT: a signal group shows the caller's line only; a wallet tracker shows a $400 buy that later sold 18%; DexScreener
+Without EDGE: a signal group shows the caller's line only; a wallet tracker shows a $400 buy that later sold 18%; DexScreener
 shows the chart after the move. Full write-up: [docs/cases/trade_ideas_TWO.md](docs/cases/trade_ideas_TWO.md).
 
 ## Why not a signal group?
 
-Paid groups post one call and then a screenshot after a 10x, with nothing in between. SCOUT tracks every call it sent:
+Paid groups post one call and then a screenshot after a 10x, with nothing in between. EDGE tracks every call it sent:
 
 * 🏁 **Follow-ups** fire at each full doubling (2x, 3x, 4x…) while the call is working.
 * 🎯 **Dip cards** flag a re-entry zone on the next wave. Nobody can watch ~600 tokens a week by hand for those moments.
@@ -43,32 +43,31 @@ Paid groups post one call and then a screenshot after a 10x, with nothing in bet
 
 **HERMES (Elysium), the whole sequence:** first alert 7 Dec at $135.6k → follow-up "+84%" on 10 Dec → dip card on 10 Dec at $218.5k →
 follow-ups "2x" and "3x" on 12 Dec. The re-entry zone paid about 2.5x on card market caps in ~34 hours. (Honest note: the dip card's own
-action said "Avoid"; SCOUT flagged the zone, not a buy.)
+action said "Avoid"; EDGE flagged the zone, not a buy.)
 
 ![HERMES follow-ups and dip](docs/cases/followup_dip_HERMES.png)
 
 [docs/cases/followup_dip_HERMES.md](docs/cases/followup_dip_HERMES.md)
 
-## The five pillars, each with a real case
+## The four pillars, each with a real case
 
-### S · Smart money: CLAWDE (Robinhood chain)
-9 Dec 6:11 AM IST · MC $166.5k · CA `0x9fae5c14252275bea63cb5bcaac9793cd87c1e18`. Two tracked wallets bought inside four minutes ($1.5k and $717)
-on a 28-minute-old token while 1h volume ran 6x its average. Peak about $2.40M (**14.4x**) 3.8h later. A wallet tracker sends two
-separate pings with no age or volume; SCOUT sent one card. Note: the card's tight stop would have been hit by a −27% dip first.
+### E · Early & timely: MEOWL, VEPE (Ethereum) and SEPE (Ethereum)
+Every card opens with a fixed top line (age, chain, MC, ATH distance, liquidity, 1h/24h volume) so you see at once whether you are early.
+MEOWL was alerted at $141k and peaked near $6.8M (**48x**); VEPE at $616.7k, peaked near $14.5M (21x within 24h) despite a "bundled: 39 wallets" flag, a reminder that **a flag is not proof**.
+SEPE needed no wallet at all: a 5m/1h volume breakout at $296k that peaked at about **37.6x** on 15m candles (the desk's own report records 31.3x).
+Honest limits: for SEPE and MEOWL the card said "wait for support" and price never came back.
 
-![CLAWDE](docs/cases/cielo_cluster_CLAWDE.png)
-
-[docs/cases/cielo_cluster_CLAWDE.md](docs/cases/cielo_cluster_CLAWDE.md) · [HERMES first buy](docs/cases/cielo_buy_HERMES.md) (Elysium, 8.1x after a −55% dip)
-
-### C · Confluence: TWO (Solana) and SEPE (Ethereum)
-TWO above joins a caller, a wallet and volume. **SEPE** needed no wallet at all: a 5m/1h volume breakout at $296k that peaked at about
-**37.6x** on 15m candles (the desk's own report records 31.3x). Honest limit: the card said "wait for support $223.3k" and price never came back.
-
+![MEOWL](docs/cases/established_pump_MEOWL.png)
 ![SEPE](docs/cases/vol_breakout_SEPE.png)
+![VEPE](docs/cases/fresh_launch_VEPE.png)
 
-[docs/cases/vol_breakout_SEPE.md](docs/cases/vol_breakout_SEPE.md)
+[MEOWL](docs/cases/established_pump_MEOWL.md) · [SEPE](docs/cases/vol_breakout_SEPE.md) · [VEPE](docs/cases/fresh_launch_VEPE.md)
 
-### O · On-chain safety: PMC (Solana), VEIL (Robinhood), MEOWL vs VEIL
+### D · Dip re-entries & follow-ups: HERMES (Elysium)
+The whole sequence is charted in the section "Why not a signal group?" above: first alert, +84% follow-up, dip card, 2x and 3x follow-ups.
+[docs/cases/followup_dip_HERMES.md](docs/cases/followup_dip_HERMES.md)
+
+### G · Guarded: PMC (Solana), VEIL (Robinhood), EGC and GORP (Solana)
 **PMC (Solana)** `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump` looked like a textbook dip-buy: 54% off the high on a 3-touch support with buyers in control. The
 card said **Avoid**: the deployer had gone from 45.5% to 0% of supply and three top holders had exited. The pool was drained about 1.2 hours later.
 
@@ -80,23 +79,20 @@ card said **Avoid**: the deployer had gone from 45.5% to 0% of supply and three 
 ![VEIL](docs/cases/warning_VEIL.png)
 
 The LP rule is strict: an unlocked-LP flag clears only with proof the LP is locked or burned, or a launchpad that locks LP by design. "Many wallets sold fine" never clears it.
-[PMC](docs/cases/warning_PMC.md) · [VEIL](docs/cases/warning_VEIL.md) · [MEOWL](docs/cases/established_pump_MEOWL.md)
+[PMC](docs/cases/warning_PMC.md) · [VEIL](docs/cases/warning_VEIL.md) · [rug study](docs/cases/rug_study.md)
 
-### U · Updates: HERMES (above)
-Follow-ups and the dip card, charted in the section "Why not a signal group?".
+### E · Evidence: TWO (Solana, above) and CLAWDE (Robinhood chain)
+Evidence means independent sources agreeing, shown on the card. TWO joined a caller, a wallet and volume. **CLAWDE**, 9 Dec 6:11 AM IST, MC $166.5k, CA `0x9fae5c14252275bea63cb5bcaac9793cd87c1e18`:
+two tracked wallets bought inside four minutes ($1.5k and $717) on a 28-minute-old token while 1h volume ran 6x its average, with an AI tag ("Meme · Anthropic stock paired cat meme").
+Peak about $2.40M (**14.4x**) 3.8h later. A wallet tracker sends two separate pings with no age or volume. Note: the card's tight stop would have been hit by a −27% dip first.
 
-### T · Timely: MEOWL and VEPE (Ethereum)
-SCOUT's first look is a fixed top line (age, chain, MC, ATH distance, liquidity, 1h/24h volume) so you see at once whether you are early. MEOWL was
-alerted at $141k and peaked near $6.8M (48x); VEPE at $616.7k, peaked near $14.5M (21x within 24h) despite a "bundled: 39 wallets" flag, a reminder that **a flag is not proof**.
+![CLAWDE](docs/cases/cielo_cluster_CLAWDE.png)
 
-![MEOWL](docs/cases/established_pump_MEOWL.png)
-![VEPE](docs/cases/fresh_launch_VEPE.png)
-
-[MEOWL](docs/cases/established_pump_MEOWL.md) · [VEPE](docs/cases/fresh_launch_VEPE.md)
+[CLAWDE](docs/cases/cielo_cluster_CLAWDE.md) · [HERMES first buy](docs/cases/cielo_buy_HERMES.md) (Elysium, 8.1x after a −55% dip)
 
 ## Solana's role
 
-Solana is SCOUT's deepest stack, because that is where launches are fastest and rugs are most common:
+Solana is EDGE's deepest stack, because that is where launches are fastest and rugs are most common:
 
 * **Helius** for wallet history, holder and deployer snapshots, parsed early-buyer events, wallet identity and DAS (table below).
 * **Solana LP veto**: on Solana an unproven or unlocked LP vetoes a card; on EVM chains it is a ⚠️ plus a penalty. Pools without an LP token to check (Meteora DLMM, Raydium CLMM, Orca Whirlpool) are shown as "unverifiable", never "0% locked".
@@ -111,7 +107,7 @@ Ethereum 667 · Base 235 · BSC 78. Wallet intelligence also covers Ink. Many of
 CLAWDE, VEIL (Robinhood chain), HERMES (Elysium), SEPE, MEOWL, VEPE (Ethereum) all appear in this README. The open-source replay in this repo scans Solana pools only;
 the multi-chain scanners are part of the production desk (not all of it is open source, see below).
 
-## Helius: how it powers SCOUT
+## Helius: how it powers EDGE
 
 Plan: Helius Developer (10M credits a month), guarded at 8M. Month to date: **202,436 credits** (about 17k a day). Full table in [docs/cases/helius.md](docs/cases/helius.md).
 
@@ -127,9 +123,9 @@ Plan: Helius Developer (10M credits a month), guarded at 8M. Month to date: **20
 Why Helius: plain RPC returns raw transactions. Turning them into "who bought in the first block, are they still holding, who funded the deployer" means decoding every DEX program and paging signatures,
 thousands of calls per token. Helius' parsed events, identity and DAS cut that to a handful, which is why holder, sniper and dev checks run on every Solana card at about 17k credits a day.
 
-## SCOUT saved you
+## EDGE saved you
 
-| Token | Chain | What SCOUT said | What happened |
+| Token | Chain | What EDGE said | What happened |
 |---|---|---|---|
 | PMC | Solana | Avoid: dev 45.5% → 0%, top holders exited | Pool drained about 1.2h later |
 | VEIL | Robinhood | LP 100% unlocked, 8 snipers holding, size small | +41%, then drained about 3.5h later |
@@ -169,7 +165,7 @@ Real cards from the production desk (chat IDs and wallet labels removed), each w
 ## Quick start (about 2 minutes, no key needed)
 
 ```bash
-git clone https://github.com/Hiladur/scout.git && cd scout
+git clone https://github.com/Hiladur/edge.git && cd edge
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt        # pytest only. The desk itself is pure Python stdlib (3.10+)
 cp .env.example .env                   # optional; every value may stay empty for a dry run

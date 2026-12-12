@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""SCOUT: smart, timely memecoin intel (Solana-first). Usage:
+"""EDGE (Claim your edge): smart, timely memecoin intel (Solana-first). Usage:
   python run.py scan            one scan pass (DRY_RUN=1 by default: cards print to the console)
   python run.py scan --replay   same, from recorded CoinGecko responses in fixtures/gt (no network, no key)
   python run.py loop            scan every SCAN_INTERVAL_S seconds (default 300)
