@@ -13,12 +13,19 @@ Track: **Trading & Financial Markets** (CoinGecko API × Superteam "Long Tail" h
 
 ## Screenshots
 
-To be added before submission (`docs/screenshots/`):
+Real cards from the production desk (chat IDs removed), and a real run of the offline replay.
 
-1. `01_buy_now.png`: a 🎯 Buy now card in the Telegram topic, with the 📋 Copy CA button
-2. `02_waiting.png`: a ⏳ Waiting for trigger card (breakout → "wait for retest")
-3. `03_followup.png`: a 🏁 Exits & updates doubling follow-up (+100%)
-4. `04_dry_run.png`: `python run.py scan` console output (DRY_RUN)
+**🎯 Buy now**: a support-zone bounce with entry, target, stop and the 📋 Copy CA button
+![Buy now card](docs/screenshots/01_buy_now.png)
+
+**⏳ Waiting for trigger**: the action names the support level to wait for
+![Waiting card](docs/screenshots/02_waiting.png)
+
+**🏁 Exits & updates**: doubling follow-ups (+100% / 2x, +200% / 3x)
+![Follow-up cards](docs/screenshots/03_followup.png)
+
+**Dry run**: `python run.py scan --replay` (DRY_RUN console output)
+![Dry run](docs/screenshots/04_dry_run.png)
 
 ## Quick start (about 2 minutes, no key needed)
 
