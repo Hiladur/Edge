@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/brand/edge_lockup_dark.png" alt="EDGE · your trench North Star" width="640"></p>
+
 # EDGE
 
 **The trenches aren't dead. Your tools are.**
@@ -16,7 +18,7 @@ rising volume and onchain safety checks **line up**, then keeps updating you as 
 | **E** | **Evidence** | Smart money (Cielo + Helius) + confluence of independent signals + an AI meme/utility tag explaining what the token is |
 
 Track: **Trading & Financial Markets** (CoinGecko API × Superteam "Long Tail" hackathon, Dec 2026).
-Demo video: https://youtu.be/Bw-7AfId1_Y · Live demo channel: [TG channel]
+Demo video: https://youtu.be/Bw-7AfId1_Y (old v3 video, to be swapped for the new EDGE video) · Live demo channel: https://t.me/TrenchEdge
 
 > Data by [CoinGecko](https://www.coingecko.com/en/api) (CoinGecko API / GeckoTerminal onchain data). Not financial advice.
 > Every outcome below is a market-cap snapshot or an OHLCV high after the alert, **not trade profit**.
