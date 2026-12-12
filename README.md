@@ -19,6 +19,17 @@ Demo video: https://youtu.be/Bw-7AfId1_Y · Live demo channel: [TG channel]
 > Data by [CoinGecko](https://www.coingecko.com/en/api) (CoinGecko API / GeckoTerminal onchain data). Not financial advice.
 > Every outcome below is a market-cap snapshot or an OHLCV high after the alert, **not trade profit**.
 
+## Why trenching is so hard now
+
+1. **Rotations are fast.** There are endless new tokens, so liquidity and attention move on in hours. In our cases the whole run took hours: CLAWDE peaked 3.8h after the alert, the first HERMES buy peaked 2.0h after, and the PMC and VEIL pools were drained 1.2h and 3.5h after their cards. You cannot babysit that by hand.
+2. **Rugs are everywhere.** In our developer history (21 months, 1,110 past launches by 154 deployers), **85% (947) ended with liquidity pulled**.
+3. **Good builders are hard to find.** With unlimited launches, building something real is less rewarded, so real builders are diluted by copies and farms. We have no clean number for this; qualitatively, copycat tickers are common enough that 435 of the cards we sent carried a copycat warning line, and ~50 more were suppressed as copycats.
+4. **No tools, no edge.** The desk screened **2,317 tokens** (first seen 22 Nov → 12 Dec 2026) and logged **6,481 cards** in its outcome ledger (25 Nov → 12 Dec). Of 7,877 outbox rows (4 → 12 Dec), 2,730 (35%) were suppressed before sending. A human cannot do that triage by hand. It is adopt or perish.
+
+*These counts come from the desk's own logs (relay and outcome databases), over the window stated; they are not the 5.5-week study window and not market-wide numbers.*
+
+EDGE is the answer: **Claim your edge.**
+
 ## Start here: a Solana case (TWO, Evidence)
 
 Alert **9 Dec 2026, 6:59 PM IST** · MC $134.8k · CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
