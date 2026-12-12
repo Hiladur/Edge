@@ -18,7 +18,7 @@ rising volume and onchain safety checks **line up**, then keeps updating you as 
 | **E** | **Evidence** | Smart money (Cielo + Helius) + confluence of independent signals + an AI meme/utility tag explaining what the token is |
 
 Track: **Trading & Financial Markets** (CoinGecko API × Superteam "Long Tail" hackathon, Dec 2026).
-Demo video: https://youtu.be/4w7eiYyyFOQ · Live demo channel: https://t.me/TrenchEdge
+Demo video: https://youtu.be/4w7eiYyyFOQ · Live demo channel: https://t.me/TrenchEdge · Launch thread on X: https://x.com/cryptoswag123/status/2131847712274555016
 
 > Data by [CoinGecko](https://www.coingecko.com/en/api) (CoinGecko API / GeckoTerminal onchain data). Not financial advice.
 > Every outcome below is a market-cap snapshot or an OHLCV high after the alert, **not trade profit**.
