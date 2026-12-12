@@ -30,7 +30,7 @@ Real cards from the production desk (chat IDs and wallet labels removed), each w
 ## Quick start (about 2 minutes, no key needed)
 
 ```bash
-git clone https://github.com/Lukmon87/solana-alert-desk.git && cd solana-alert-desk
+git clone https://github.com/Hiladur/solana-alert-desk.git && cd solana-alert-desk
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt        # pytest only. The desk itself is pure Python stdlib (3.10+)
 cp .env.example .env                   # optional; every value may stay empty for a dry run
