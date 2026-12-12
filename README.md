@@ -1,6 +1,8 @@
 # EDGE
 
-**Claim your edge.** *EDGE: smart, timely memecoin intel across chains.*
+**The trenches aren't dead. Your tools are.**
+
+**EDGE: your trench North Star.** *Smart, timely memecoin intel across chains.*
 
 Nowadays many traders have stopped touching memecoins: too many rugs, and the hope of asymmetric gains is gone. With the right tools, anyone can build their own edge.
 EDGE is that toolset. A wallet ping alone is noise: the token may already be at its top, or dead with no momentum. EDGE only sends a card when smart money, a real support,
@@ -28,7 +30,7 @@ Demo video: https://youtu.be/Bw-7AfId1_Y · Live demo channel: [TG channel]
 
 *These counts come from the desk's own logs (relay and outcome databases), over the window stated; they are not the 5.5-week study window and not market-wide numbers.*
 
-EDGE is the answer: **Claim your edge.**
+EDGE is the answer: **EDGE: your trench North Star.**
 
 ## Start here: a Solana case (TWO, Evidence)
 
